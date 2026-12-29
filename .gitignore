@@ -1,4 +1,5 @@
-/data/raw/
+/data/raw/*
+!/data/raw/README.md
 /.venv/
 .ipynb_checkpoints/
 __pycache__/
