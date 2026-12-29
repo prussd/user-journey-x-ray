@@ -1,0 +1,9 @@
+/data/raw/
+/.venv/
+/_stat_import_*/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
