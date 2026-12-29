@@ -1,6 +1,6 @@
 -- H4: конверсия в будни и выходные по неделям.
 -- Те же правила, период и UTC, что в sql/01_weekly_funnel.sql.
--- Экспорт результата: statistical_analysis/weekday_weekend.csv.
+-- Выгрузка: data/processed/weekday_weekend.csv.
 WITH period_events AS NOT MATERIALIZED (
     SELECT visitorid, itemid, event, event_time
     FROM events_with_categories

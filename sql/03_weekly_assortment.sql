@@ -1,18 +1,6 @@
 -- Снимок известного ассортимента на начало каждой полной недели (UTC).
 -- NULL availability означает неизвестное состояние товара.
-WITH RECURSIVE category_roots AS (
-    SELECT categoryid, categoryid AS root_category_id
-    FROM category_tree
-    WHERE parentid IS NULL
-
-    UNION ALL
-
-    SELECT child.categoryid, p.root_category_id
-    FROM category_tree AS child
-    JOIN category_roots AS p
-        ON child.parentid = p.categoryid
-),
-weeks AS (
+WITH weeks AS (
     SELECT generate_series(
         TIMESTAMP '2015-05-04',
         TIMESTAMP '2015-09-07',

@@ -1,5 +1,5 @@
 -- Первый календарный день пользователя в UTC+3.
--- Сегмент определяется по самому дальнему событию этого дня.
+-- Группа первого дня: покупка, корзина без покупки или только просмотр.
 WITH first_day AS (
     SELECT visitorid, MIN((event_time AT TIME ZONE 'Europe/Moscow')::date) AS day
     FROM events_with_categories
