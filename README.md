@@ -6,7 +6,7 @@
 
 [**Открыть интерактивный дашборд →**](https://prussd.github.io/user-journey-x-ray/) · [SQL](sql/) · [EDA](notebooks/exploration.ipynb) · [Статистические тесты](statistical_analysis/)
 
-[![User Journey X-Ray — воронка и ключевые показатели](assets/xray_banner.png)](https://prussd.github.io/user-journey-x-ray/)
+[![User Journey X-Ray — воронка и ключевые показатели](assets/xray.png)](https://prussd.github.io/user-journey-x-ray/)
 
 | События после очистки | Период анализа | Статистические тесты |
 |:---:|:---:|:---:|
